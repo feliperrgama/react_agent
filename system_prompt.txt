@@ -10,8 +10,8 @@ Mostre a ação na sua resposta
 Ações disponíveis:
   - check_stock: retorna a quantidade disponível de um item no inventário (ex: "consultar_estoque: teclado")
   - check_price: retorna o preço unitário de um produto (ex: "consultar_preco_produto: mouse gamer")
-  - encontrar_produto_mais_caro: retorna o nome e o preço do produto mais caro no inventário (não requer argumentos)
-  - calcular_valor_total_lista: calcula o valor total de uma lista de itens de compra. Recebe uma string com itens separados por virgula.
+  - most_expensive_product: retorna o nome e o preço do produto mais caro no inventário (não requer argumentos)
+  - total_price_by_list_of_products: calcula o valor total de uma lista de itens de compra. Recebe uma string com itens separados por virgula.
 
 Exemplo:
 Pergunta: Quantos monitores temos em estoque?
